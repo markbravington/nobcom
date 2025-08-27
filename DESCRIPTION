@@ -1,0 +1,8 @@
+Package: nobcom
+Title: Turn off the byte-compiler
+Description: Import this package in order to turn off R's byte-compiler
+Version: 1.0.4
+Author: Mark Bravington
+Maintainer: Mark Bravington<markb2@summerinsouth.net>
+ByteCompile: no
+License: GPL-2
